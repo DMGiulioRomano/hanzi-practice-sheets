@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+
+# Output files
+*.pdf
+*.svg
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
