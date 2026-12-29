@@ -194,7 +194,7 @@ pdf_path = "tianzi_grid.pdf"
 
 # Genera PDF direttamente con ReportLab + font CJK
 print("📄 Generazione PDF...")
-create_tianzi_pdf(pdf_path, chars, page_size=A5)
+create_tianzi_pdf(pdf_path, chars, page_size=A4)
 
 print(f"✅ SVG: {svg_path}")
 #print(f"✅ PDF: {pdf_path}")
