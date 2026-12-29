@@ -1,5 +1,7 @@
 # 田字格 Tianzi Grid Generator
 
+> **Repo archiviato.** Non è più sviluppato: l'ho sostituito con i fogli del mio repo `cinese`, che è privato. Il codice resta qui da consultare e funziona come descritto sotto.
+
 Genera fogli di pratica per caratteri cinesi (田字格) in PDF, pronti per la stampa.
 
 Ogni riga corrisponde a un carattere: la prima cella mostra la pronuncia pinyin, la seconda il carattere di riferimento, le restanti sono celle vuote con le linee guida (croce + diagonali) per esercitarsi. Il PDF è multi-pagina: se i caratteri nel file di testo sono più di quanti ne entrano in una pagina, vengono distribuiti automaticamente sui fogli successivi.
